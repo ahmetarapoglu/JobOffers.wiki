@@ -1,4 +1,4 @@
-// C# Example
-public string Greet(string name) {
-  return $"Hello, {name}!";
+```javascript
+function greet(name) {
+  return `Hello, ${name}!`;
 }
