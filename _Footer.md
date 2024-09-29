@@ -1,4 +1,4 @@
-```markdown
-function greet(name) {
-  return `Hello, ${name}!`;
-}```markdown
+// C# Example
+public string Greet(string name) {
+  return $"Hello, {name}!";
+}
